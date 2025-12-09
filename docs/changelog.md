@@ -1,4 +1,15 @@
-# Changelog
+---
+title: Changelog
+filters:
+  - path: gitlink
+    at: post-quarto
+extensions:
+  gitlink:
+    platform: github
+    base-url: https://github.com
+    repository-name: etiennebacher/jarl
+---
+
 
 ## Development
 
@@ -10,7 +21,7 @@
 
   A new CLI argument `--no-default-exclude` can be used to check those files as
   well. This argument overrides the `default-exclude = true` option when set in
-  `jarl.toml` (#178, @novica).
+  `jarl.toml` #178, @novica
 
 ### Features
 

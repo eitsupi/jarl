@@ -27,3 +27,18 @@ new_content <- c(
   new_content
 )
 writeLines(new_content, con = "index.md")
+
+readLines("changelog.md", warn = FALSE) |>
+  gsub("# Changelog", "", x = _) |>
+  c("---
+title: Changelog
+filters:
+  - path: gitlink
+    at: post-quarto
+extensions:
+  gitlink:
+    platform: github
+    base-url: https://github.com
+    repository-name: etiennebacher/jarl
+---", x = _) |>
+  writeLines(con = "changelog.md")
